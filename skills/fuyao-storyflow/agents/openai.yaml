@@ -1,0 +1,4 @@
+interface:
+  display_name: "FuYaoStoryFlow"
+  short_description: "保留作者原意，诊断和重排短视频文稿、分镜，结合观看数据复盘"
+  default_prompt: "请用 $fuyao-storyflow 优化这份短视频稿，保留我的口吻和事实，给出新旧对照和一份可直接使用的稿子。"
