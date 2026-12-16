@@ -72,8 +72,14 @@ The questions can overlap. A tutorial can show the result first. A story can lea
 Paste this into Codex with the skill installer available.
 
 ```text
-Use $skill-installer to install skills/fuyao-storyflow
-from the GitHub repository yaodongdong0405-max/FuYaoStoryFlow.
+Use $skill-installer
+to install from GitHub.
+Owner
+yaodongdong0405-max
+Repository
+FuYaoStoryFlow
+Skill directory
+skills/fuyao-storyflow
 ```
 
 <details>
@@ -93,22 +99,36 @@ Check for local changes before replacing an existing copy. Keep `SKILL.md`, `ref
 Start with a read-through. The example is fictional.
 
 ```text
-$fuyao-storyflow Don’t rewrite yet. Which detail should I keep?
-Does one line give away the ending too soon? Quote it.
+$fuyao-storyflow
+Don't rewrite yet.
+Which detail matters?
+Where do I give away
+the ending? Quote it.
 
 Dad’s learning to type.
-Last night, Dad texted me two words. My full name. Mei Lin.
-The last time he called me that, I’d scored 38 out of 100 on a math test.
-I called him right back. “Dad, what’s wrong?”
-“Nothing. I learned to type today. Thought I’d try your name first.”
+Last night, Dad texted me
+two words. My full name.
+Mei Lin.
+The last time he called
+me that, I’d scored 38
+out of 100 on a math test.
+I called him right back.
+“Dad, what’s wrong?”
+“Nothing. I learned to
+type today. Thought I’d
+try your name first.”
 ```
 
 Then try this in the same conversation.
 
 ```text
-Change only the opening so we worry with Mei.
-Keep the test score and Dad’s reply word for word.
-Show me what changed and what I lose, then give me a clean script.
+Edit the opening only.
+Let us worry with Mei.
+Keep the score and Dad’s
+reply word for word.
+Compare the two openings.
+What do I gain or lose?
+Then give a clean draft.
 ```
 
 ## Five ways to use it
